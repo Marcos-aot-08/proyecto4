@@ -1,10 +1,9 @@
 body {
   font-family: Arial, sans-serif;
   margin: 0;
-  background-image: url(ae4eed840ecdc8f58591720ed2b82fe99cad5c8d.jpg);
+  background-image: url(wall_board_lights_black_background_4k_hd_black_background-2560x1440.jpg);
   background-size: 2150px;
-
- }
+}
 
 #Inicio {
   width: 100%;
@@ -14,11 +13,32 @@ body {
   color: rgb(128, 0, 0);
 }
 
+.Botones{
+  width: 0%;
+  padding: 0%;
+  text-align: center;
+}
+
+.Botones ul{
+  list-style: none;
+  width: 0%;
+  padding: 0%;
+}
+
+.Botones li{
+  display: inline-block;
+  margin: 10px 8px;
+}
+
+#Categoria{
+  color:white
+}
+
 #coches {
   display: flex;
   justify-content: space-between;
   padding: 1em;
-  flex-wrap: wrap;
+  flex-wrap: wrap;    
 }
 
 #coche1, #coche2, #coche3 {
@@ -47,12 +67,21 @@ body {
   
 }
 
+#Contacto{
+  width: 25%;
+  background-color: #8d8d8d;
+  text-align: center;
+  padding: 1em;
+  color: rgb(255, 255, 255);
+  margin-top: 100px;
+  margin-left: 700px;
+}
+
 #Final{
-  font-family: Arial, sans-serif;
   padding: 1em;
   width: 100%;
-  margin-top: 230px;
+  margin-top: 300px;
   background-color: #686868;
   text-align: center;
-
+  bottom: 0px;
 }
